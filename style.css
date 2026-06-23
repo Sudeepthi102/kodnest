@@ -1,0 +1,80 @@
+body {
+  font-family: 'Georgia', serif;
+  background: #e0e0e0; /* grey background to mimic wall/board */
+  margin: 0;
+  padding: 40px; /* space around the sheet */
+}
+
+.sheet {
+  background: #fdfcf7; /* off-white paper color */
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3); /* pasted effect */
+  border: 1px solid #ccc;
+}
+
+header {
+  text-align: center;
+  padding: 10px;
+  border-bottom: 3px solid #444;
+}
+
+.banner {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+header p {
+  margin: 5px 0;
+  font-size: 1.1em;
+}
+
+.headline {
+  border-bottom: 2px solid #444;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.columns article {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+
+.columns img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.events {
+  margin-top: 30px;
+  background: #f4f4f4;
+  padding: 15px;
+  border: 1px solid #ccc;
+}
+
+footer {
+  text-align: center;
+  background: #222;
+  color: #fff;
+  padding: 10px;
+  margin-top: 30px;
+}
+footer a {
+  color: #ffcc00;
+  text-decoration: none;
+}
